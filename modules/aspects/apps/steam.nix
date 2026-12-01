@@ -19,12 +19,13 @@
               ;
           };
         };
-
+        hardware.steam-hardware.enable = true;
         programs = {
           steam = {
             enable = true;
             remotePlay.openFirewall = true;
             protontricks.enable = true;
+            extest.enable = true;
             localNetworkGameTransfers.openFirewall = true;
             extraPackages = builtins.attrValues {
               inherit (pkgs)
