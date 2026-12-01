@@ -1,0 +1,9 @@
+keys:
+  - &dragonfly age1hv7scf3cj4zwrsz6hw8ukwjtn7l47f24gfcprl0p9u7z85zkvcqsrlnj99
+  - &seadragon age157urc5d5nljs0dqjnu0retzplx8ps6p4xqj6ng4rkgz0drnchv2sr6qn6w
+  - &admin age1n9n92n55f52g8k0e4ncgm6glysxu0cjpyvff8v59mjffldhn3ffs0lzewz
+creation_rules:
+  - age:
+      - *dragonfly
+      - *seadragon
+      - *admin
