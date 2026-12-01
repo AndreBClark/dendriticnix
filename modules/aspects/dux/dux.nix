@@ -82,6 +82,7 @@
               powerUsagePlugin.enable = true;
               volumeMixer.enable = true;
               webSearch.enable = true;
+              virtualKeyboard.enable = true;
               dmsThemeSync = {
                 enable = true;
                 settings = {
@@ -157,12 +158,15 @@
           };
       };
     nixos = {
-      programs.dux-search = {
-        enable = true;
-        systemd = {
+      programs = {
+        dux-search = {
           enable = true;
-          target = "default.target";
+          systemd = {
+            enable = true;
+            target = "default.target";
+          };
         };
+        ydotool.enable = true;
       };
     };
   };
