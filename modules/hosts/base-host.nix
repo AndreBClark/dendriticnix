@@ -8,6 +8,8 @@
       den.aspects.development
     ];
 
-    nixos = { };
+    nixos = {
+      services.openssh.enable = true;
+    };
   };
 }
