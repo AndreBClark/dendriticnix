@@ -33,10 +33,8 @@
           programs = {
             inherit direnv;
           };
-
           sops = {
             defaultSopsFile = ../../../secrets.yaml;
-            age.keyFile = "/home/andrec/.config/sops/age/keys.txt";
 
             secrets."nix-netrc" = {
               mode = "0440";
