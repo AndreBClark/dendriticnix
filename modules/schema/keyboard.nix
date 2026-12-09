@@ -18,7 +18,7 @@
     };
 
     options = lib.mkOption {
-      default = "altwin:menu_win,ctrl:nocaps";
+      default = "";
       type = lib.types.commas;
       example = "grp:caps_toggle,grp_led:scroll";
       description = ''

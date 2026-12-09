@@ -3,7 +3,7 @@
     homeManager = {
       programs.fd = {
         enable = true;
-        hidden = false;
+        hidden = true;
         extraOptions = [
           "--color=always"
         ];
