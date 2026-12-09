@@ -482,8 +482,8 @@
         "name": "DP-2"
       },
       {
-        "name": "HDMI-A-1",
-        "model": "EM2FPAB27B"
+        "model": "EM2FPAB27B",
+        "name": "HDMI-A-1"
       }
     ],
     "notifications": [
@@ -620,8 +620,17 @@
           "showMicIcon": true
         },
         {
-          "id": "notepadButton",
+          "id": "clipboard",
           "enabled": true
+        },
+        {
+          "id": "battery",
+          "enabled": true,
+          "showBatteryPercentOnlyOnBattery": true,
+          "showBatteryTime": true,
+          "showBatteryTimeOnlyOnBattery": true,
+          "showBatteryPowerDischarging": true,
+          "batteryStyle": "icon"
         }
       ],
       "screenPreferences": [

@@ -1,5 +1,5 @@
 {
-  "wallpaperPath": "/home/andrec/Pictures/Wallpapers-tokyo-night-dark/wallhaven.cc_vqpoql.jpeg",
+  "wallpaperPath": "/home/andrec/Pictures/Wallpapers-tokyo-night-dark/wallhaven.cc_6q3eqw.jpeg",
   "weatherLocation": "",
   "terminalOverride": "kitty",
   "includedTransitions": [
@@ -23,7 +23,7 @@
     ]
   },
   "barPinnedApps": [
-    "vivaldi-stable",
+    "zen-twilight",
     "dms_settings",
     "spotify",
     "kitty",
