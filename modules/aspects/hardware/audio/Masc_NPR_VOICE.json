@@ -243,6 +243,17 @@
       "stereo-link": 100.0,
       "threshold": -1.5
     },
+    "rnnoise#0": {
+      "bypass": false,
+      "enable-vad": true,
+      "input-gain": 0.0,
+      "model-name": "\"\"",
+      "output-gain": 0.0,
+      "release": 50.0,
+      "use-standard-model": true,
+      "vad-thres": 50.0,
+      "wet": 0.0
+    },
     "plugins_order": [
       "rnnoise#0",
       "gate#0",
@@ -250,17 +261,6 @@
       "compressor#0",
       "deesser#0",
       "limiter#0"
-    ],
-    "rnnoise#0": {
-      "bypass": false,
-      "enable-vad": false,
-      "input-gain": 0.0,
-      "model-name": "\"\"",
-      "output-gain": 0.0,
-      "release": 500.0,
-      "use-standard-model": true,
-      "vad-thres": 80.0,
-      "wet": 0.0
-    }
+    ]
   }
 }
