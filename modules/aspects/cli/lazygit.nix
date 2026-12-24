@@ -54,8 +54,10 @@
               "main"
               "master"
             ];
-
-            skipHookPrefix = "WIP";
+            skipHookPrefixes = [
+              "WIP"
+              "skiphook"
+            ];
 
             commit = {
               autoWrapCommitMessage = true;
