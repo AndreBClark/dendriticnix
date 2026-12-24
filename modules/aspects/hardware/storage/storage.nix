@@ -17,8 +17,15 @@
             };
             fwupd.enable = true;
           };
+          programs.fuse.enable = true;
           environment.systemPackages = builtins.attrValues {
-            inherit (pkgs) libimobiledevice ifuse;
+            inherit (pkgs)
+              libimobiledevice
+              ifuse
+              fuse
+              fuse3
+              appimage-run
+              ;
           };
         };
       homeManager = {
