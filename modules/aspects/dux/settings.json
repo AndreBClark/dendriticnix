@@ -1,6 +1,6 @@
 {
   "currentThemeName": "custom",
-  "customThemeFile": "/nix/store/cj41k82ifwlbzf5h51hxjn6g4qwxfvln-dankMaterialShell-stylix-color-theme.json",
+  "customThemeFile": "/nix/store/671h0giifn88r6cf95gwv3adi841kgz5-dankMaterialShell-stylix-color-theme.json",
   "registryThemeVariants": {
     "catppuccin": {
       "dark": {
@@ -11,13 +11,16 @@
     "rosePine": "rosePine"
   },
   "radiusStrength": 60,
+  "focusRingWidth": 4,
   "clockFormat": "24h",
   "useFahrenheit": true,
+  "motionDuration": 0,
   "enableRippleEffects": false,
+  "switchStateIcons": true,
   "blurBorderEnabled": true,
   "blurBorderColor": "primary",
   "blurBorderOpacity": 0.24,
-  "wallpaperBackgroundColorMode": "surface",
+  "wallpaperBackgroundColorMode": "primary",
   "lockDateFormat": "dddd, MMMM d",
   "useAutoLocation": true,
   "fontFamily": "JetBrainsMono Nerd Font",
@@ -54,6 +57,7 @@
       "spacing": 8,
       "itemSpacing": 8,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 0.8,
       "followInterfaceStyle": true,
@@ -61,10 +65,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": true,
       "editOnRightClick": true,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": true,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "line",
@@ -149,6 +155,7 @@
   ],
   "currentThemeCategory": "custom",
   "popupTransparency": 0.75,
+  "settingsWindowLayout": "integrated",
   "dmsWindowsFloatingSeeded": [
     "niri",
     "hyprland",
@@ -161,19 +168,20 @@
   "widgetBackgroundColor": "sch",
   "widgetColorMode": "colorful",
   "firstDayOfWeek": 2,
+  "reduceMotion": false,
   "springBounce": 2,
-  "motionEffect": 2,
+  "motionEffect": 3,
   "m3ElevationColorMode": "surfaceVariant",
   "barElevationEnabled": false,
   "blurEnabled": true,
   "blurBorderSeeded": true,
   "foregroundLayerTransparency": 0.8,
   "blurLayerOutlineOpacity": 0.4,
-  "focusRingWidth": 4,
   "blurWallpaperOnOverview": true,
   "systemTrayIconTintMode": "primary",
   "systemTrayIconTintSaturation": 5,
   "systemTrayIconTintStrength": 200,
+  "controlCenterColumns": 8,
   "controlCenterWidgets": [
     {
       "col": 0,
@@ -349,28 +357,36 @@
   "spotlightBarShowModeChips": true,
   "dashTabs": [
     {
-      "enabled": true,
-      "id": "overview"
+      "id": "overview",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "id": "media"
+      "id": "weather",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "id": "wallpaper"
+      "id": "media",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "id": "weather"
+      "id": "wallpaper",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "id": "notifications"
+      "id": "profiles",
+      "enabled": true
     },
     {
-      "enabled": true,
-      "id": "wellbeing"
+      "id": "notifications",
+      "enabled": true
+    },
+    {
+      "id": "wellbeing",
+      "enabled": false
+    },
+    {
+      "id": "settings",
+      "enabled": false
     }
   ],
   "dashCards": [
@@ -419,9 +435,12 @@
     }
   },
   "iconThemeDark": "Papirus-Dark",
+  "iconThemePerMode": false,
+  "iconFolderRecolor": true,
   "cursorSettings": {
     "cursor": 32,
-    "theme": "BreezeX-RosePine-Linux"
+    "theme": "BreezeX-RosePine-Linux",
+    "size": 28
   },
   "soundsEnabled": false,
   "acMonitorTimeout": 300,
@@ -432,6 +451,7 @@
   "batteryAutoPowerSaver": true,
   "lowerDisplayRefreshRateOnBattery": true,
   "terminalsAlwaysDark": true,
+  "terminalPalette": "default",
   "muxType": "zellij",
   "matugenTemplateHyprland": false,
   "matugenTemplateMangowc": false,
@@ -440,11 +460,14 @@
   "matugenTemplateZenBrowser": false,
   "matugenTemplateVesktop": false,
   "matugenTemplateEquibop": false,
+  "matugenBrowserProfiles": true,
   "matugenTemplateFoot": false,
   "matugenTemplateAlacritty": false,
+  "matugenTemplateNeovim": false,
   "matugenTemplateWezterm": false,
   "matugenTemplateVscode": false,
   "matugenTemplateEmacs": false,
+  "matugenTemplateZed": true,
   "matugenTemplateNeovimSettings": {
     "dark": {
       "baseTheme": "oceanic-next",
@@ -593,9 +616,9 @@
         },
         {
           "enabled": true,
-          "focusedWindowCompactMode": false,
           "focusedWindowSize": 3,
-          "id": "focusedWindow"
+          "id": "focusedWindow",
+          "focusedWindowShowAppName": true
         }
       ],
       "maximizeWidgetIcons": false,
@@ -620,17 +643,18 @@
           "showMicIcon": true
         },
         {
-          "id": "clipboard",
-          "enabled": true
+          "enabled": true,
+          "id": "clipboard"
         },
         {
-          "id": "battery",
+          "batteryStyle": "icon",
           "enabled": true,
+          "id": "battery",
           "showBatteryPercentOnlyOnBattery": true,
+          "showBatteryPowerDischarging": true,
           "showBatteryTime": true,
           "showBatteryTimeOnlyOnBattery": true,
-          "showBatteryPowerDischarging": true,
-          "batteryStyle": "icon"
+          "batteryDirection": "vertical"
         }
       ],
       "screenPreferences": [
@@ -765,12 +789,29 @@
         },
         {
           "enabled": true,
-          "id": "cpuUsage",
-          "minimumWidth": false
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
           "enabled": true,
-          "id": "cpuTemp"
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
         },
         {
           "enabled": true,
@@ -933,14 +974,14 @@
   ],
   "builtInPluginSettings": {
     "dms_clipboard_search": {
-      "enabled": false,
+      "enabled": true,
       "trigger": "cb"
     },
     "dms_power": {
       "trigger": "pw"
     },
     "dms_qr_generator": {
-      "trigger": "qrg"
+      "trigger": "qr"
     },
     "dms_settings_search": {
       "enabled": true,
@@ -968,5 +1009,5 @@
   "barInsetPaddingShared": 8,
   "barInsetPaddingSyncAll": true,
   "frameBarInsetPadding": 0,
-  "configVersion": 42
+  "configVersion": 52
 }

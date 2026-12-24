@@ -1,6 +1,13 @@
 {
-  "wallpaperPath": "/home/andrec/Pictures/Wallpapers-tokyo-night-dark/wallhaven.cc_6q3eqw.jpeg",
+  "wallpaperPath": "/home/andrec/Pictures/Wallpapers-tokyo-storm/AC6_1316190.jpeg",
   "weatherLocation": "",
+  "lockScreenAutoPositions": {
+    "DP-2": {
+      "width": 2560,
+      "height": 1440,
+      "positions": {}
+    }
+  },
   "terminalOverride": "kitty",
   "includedTransitions": [
     "fade"
@@ -9,7 +16,7 @@
   "wallpaperCyclingRandom": true,
   "wallpaperCyclingRecursive": true,
   "wallpaperCyclingInterval": 900,
-  "wallpaperCyclingFolderPath": "/home/andrec/Pictures/Wallpapers-tokyo-night-dark",
+  "wallpaperCyclingFolderPath": "/home/andrec/Pictures/Wallpapers-tokyo-storm",
   "dockPins": {
     "dock": [
       "kitty",
@@ -40,6 +47,10 @@
     "#7aa2f7",
     "#4d2e21"
   ],
+  "recentWallpapers": [
+    "/home/andrec/Pictures/Wallpapers-tokyo-moon/wallhaven.cc_o533g5.jpeg"
+  ],
+  "showThirdPartyPlugins": true,
   "hiddenApps": [
     "nvim",
     "xterm",
@@ -91,5 +102,6 @@
     }
   },
   "lastAppliedIconTheme": "Papirus-Dark",
-  "configVersion": 7
+  "iconFoldersPresent": true,
+  "configVersion": 8
 }
