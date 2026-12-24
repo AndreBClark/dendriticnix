@@ -87,7 +87,7 @@ in
     provides.to-users.homeManager = {
       xdg.dataFile = {
         "easyeffects/input/NPR.json".source = ./Masc_NPR_VOICE.json;
-        "easyeffects/input/Military.json".source = ./Military_Comm.json;
+        # "easyeffects/input/Military.json".source = ./Military_Comm.json;
       };
       services.easyeffects.enable = true;
     };

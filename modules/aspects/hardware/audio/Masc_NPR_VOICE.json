@@ -249,9 +249,9 @@
       "input-gain": 0.0,
       "model-name": "\"\"",
       "output-gain": 0.0,
-      "release": 50.0,
+      "release": 400.0,
       "use-standard-model": true,
-      "vad-thres": 50.0,
+      "vad-thres": 90.0,
       "wet": 0.0
     },
     "plugins_order": [

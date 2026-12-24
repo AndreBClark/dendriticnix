@@ -9,10 +9,7 @@ in
       lib.mkMerge [
         {
           environment.systemPackages = [
-            pkgs.pulseaudio # pactl — needed by audio-toggle-port
-            (pkgs.writeShellScriptBin "audio-toggle-port" ''
-              # your existing script body here
-            '')
+            pkgs.pulseaudio
           ];
         }
         (mkAlsaVisibility "seadragon" [
@@ -29,33 +26,7 @@ in
             actions.update-props."device.disabled" = true;
           }
         ])
-        (mkHdaPinRetask {
-          inherit pkgs;
-          description = "Retask ALC898 rear pin 0x15 as headphone output";
-          pins = [
-            {
-              pin = "0x14";
-              value = "0x01114010";
-            }
-            {
-              pin = "0x15";
-              value = "0x0221401f";
-            }
-            {
-              pin = "0x16";
-              value = "0x411111f0";
-            }
-            {
-              pin = "0x17";
-              value = "0x411111f0";
-            }
-            {
-              pin = "0x1b";
-              value = "0x411111f0";
-            }
-          ];
-          extraCommands = "echo 'auto_mute = no' > hints";
-        })
+        # mkHdaPinRetask removed — see den.aspects.seadragon-pin-retask below
       ];
 
     provides.to-users.homeManager =
@@ -82,5 +53,39 @@ in
           ];
         }
       ];
+  };
+
+  # Opt-in: add `den.aspects.seadragon-pin-retask` to the seadragon
+  # aspect's includes to re-enable.
+  den.aspects.seadragon-pin-retask = {
+    nixos =
+      { pkgs, ... }:
+      mkHdaPinRetask {
+        inherit pkgs;
+        description = "Retask ALC898 rear pin 0x15 as headphone output";
+        pins = [
+          {
+            pin = "0x14";
+            value = "0x01114010";
+          }
+          {
+            pin = "0x15";
+            value = "0x0221401f";
+          }
+          {
+            pin = "0x16";
+            value = "0x411111f0";
+          }
+          {
+            pin = "0x17";
+            value = "0x411111f0";
+          }
+          {
+            pin = "0x1b";
+            value = "0x411111f0";
+          }
+        ];
+        extraCommands = "echo 'auto_mute = no' > hints";
+      };
   };
 }
