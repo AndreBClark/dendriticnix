@@ -43,6 +43,21 @@
               Cryptomining = true;
               Fingerprinting = true;
             };
+            FirefoxHome = {
+              Search = false;
+              TopSites = false;
+              SponsoredTopSites = false;
+              Highlights = false;
+              Pocket = false;
+              SponsoredPocket = false;
+            };
+            SearchSuggestEnabled = true;
+            TranslateEnabled = true;
+            PictureInPicture = {
+              Enabled = true;
+              Locked = false;
+            };
+            HardwareAcceleration = true;
           };
           profiles = {
             default = {
@@ -56,121 +71,113 @@
               search = {
                 force = true;
                 default = "ddg";
+                privateDefault = "ddg";
                 engines =
                   let
-                    params = [
-                      {
-                        name = "query";
-                        value = "searchTerms";
-                      }
-                    ];
+                    nixIcon = "${pkgs.nixos-icons}/share/icons/hicolor/scalable/apps/nix-snowflake.svg";
                   in
                   {
                     nixp = {
                       name = "NixOS Package Search";
                       urls = [
-                        {
-                          template = "https://search.nixos.org/packages?channel=unstable&query={searchTerms}";
-                          inherit params;
-                        }
+                        { template = "https://search.nixos.org/packages?channel=unstable&query={searchTerms}"; }
                       ];
-
-                      icon = "${pkgs.nixos-icons}/share/icons/hicolor/scalable/apps/nix-snowflake.svg";
-                      definedAliases = [ "@nx" ];
+                      icon = nixIcon;
+                      definedAliases = [ "@nxp" ];
+                      order = 1;
                     };
 
                     nixopts = {
-                      name = "NixOS Package Search";
+                      name = "NixOS Options Search";
                       urls = [
-                        {
-                          template = "https://search.nixos.org/options?channel=unstable&query={searchTerms}";
-                          inherit params;
-                        }
+                        { template = "https://search.nixos.org/options?channel=unstable&query={searchTerms}&type=options"; }
                       ];
-
-                      icon = "${pkgs.nixos-icons}/share/icons/hicolor/scalable/apps/nix-snowflake.svg";
+                      icon = nixIcon;
                       definedAliases = [ "@nxo" ];
+                      order = 2;
                     };
+
                     githubRepos = {
                       name = "GitHub Repo Search";
                       urls = [
-                        {
-                          template = "https://github.com/search?q={searchTerms}&type=repositories";
-                          inherit params;
-                        }
+                        { template = "https://github.com/search?q={searchTerms}&type=repositories"; }
                       ];
+                      iconUpdateURL = "https://github.com/favicon.ico";
                       definedAliases = [
-                        "@gh"
                         "@ghr"
                       ];
+                      order = 3;
                     };
+
                     githubCode = {
                       name = "GitHub Code Search";
                       urls = [
-                        {
-                          template = "https://github.com/search?q={searchTerms}&type=code";
-                          inherit params;
-                        }
+                        { template = "https://github.com/search?q={searchTerms}&type=code"; }
                       ];
-                      definedAliases = [
-                        "@ghc"
-                      ];
+                      iconUpdateURL = "https://github.com/favicon.ico";
+                      definedAliases = [ "@ghc" ];
+                      order = 4;
                     };
+
                     githubCodeNix = {
                       name = "GitHub Nix Code Search";
                       urls = [
-                        {
-                          template = "https://github.com/search?q=language%3Anix+{searchTerms}&type=code";
-                          inherit params;
-                        }
+                        { template = "https://github.com/search?q=language:nix+{searchTerms}&type=code"; }
                       ];
-                      definedAliases = [
-                        "@ghn"
-                      ];
+                      iconUpdateURL = "https://github.com/favicon.ico";
+                      definedAliases = [ "@ghn" ];
+                      order = 5;
                     };
-                    MDN = {
+
+                    mdn = {
                       name = "MDN Web documentation";
                       urls = [
-                        {
-                          template = "https://developer.mozilla.org/en-US/search?q={searchTerms}";
-                          inherit params;
-                        }
+                        { template = "https://developer.mozilla.org/en-US/search?q={searchTerms}"; }
                       ];
+                      iconUpdateURL = "https://developer.mozilla.org/favicon.ico";
                       definedAliases = [ "@mdn" ];
+                      order = 6;
                     };
+
                     youtube = {
                       name = "YouTube";
                       urls = [
-                        {
-                          template = "https://www.youtube.com/results?search_query={searchTerms}";
-                          inherit params;
-                        }
+                        { template = "https://www.youtube.com/results?search_query={searchTerms}"; }
                       ];
+                      iconUpdateURL = "https://www.youtube.com/favicon.ico";
                       definedAliases = [ "@yt" ];
+                      order = 7;
                     };
+
                     stylix = {
                       name = "Stylix docs search";
                       urls = [
-                        {
-                          template = "https://nix-community.github.io/stylix/?search={searchTerms}";
-                          inherit params;
-                        }
+                        { template = "https://nix-community.github.io/stylix/?search={searchTerms}"; }
                       ];
+                      iconUpdateURL = "https://nix-community.github.io/stylix/favicon.ico";
                       definedAliases = [ "@sty" ];
+                      order = 8;
                     };
+
                     nixvim = {
                       name = "Nixvim docs Search";
                       urls = [
-                        {
-                          template = "https://nix-community.github.io/nixvim/?search={searchTerms}";
-                          inherit params;
-                        }
+                        { template = "https://nix-community.github.io/nixvim/?search={searchTerms}"; }
                       ];
+                      iconUpdateURL = "https://nix-community.github.io/nixvim/favicon.ico";
                       definedAliases = [ "@xvim" ];
+                      order = 9;
+                    };
+                    noogle = {
+                      name = "Noogle (Nix function search)";
+                      urls = [ { template = "https://noogle.dev/q?term={searchTerms}"; } ];
+                      iconUpdateURL = "https://noogle.dev/favicon.ico";
+                      definedAliases = [ "@no" ];
                     };
                   };
               };
               extensions = {
+                force = true;
                 packages = builtins.attrValues {
                   inherit (firefox-addons)
                     ublock-origin
@@ -179,7 +186,6 @@
                     steam-database
                     dark-mode-webextension
                     clearurls
-                    dearrow
                     darkreader
                     decentraleyes
                     disconnect
@@ -188,7 +194,6 @@
                     protondb-for-steam
                     youtube-alternative-switch
                     blocktube
-                    d004c62a8aed4f3b8ddd
                     ;
                 };
                 settings = {
