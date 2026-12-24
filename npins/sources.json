@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "bd7d87b89935dc8a4155dac34f73e73b395b0d7e",
-      "url": "https://github.com/NMWplays/Liquid-Lyrics/archive/bd7d87b89935dc8a4155dac34f73e73b395b0d7e.tar.gz",
-      "hash": "sha256-Pz4FtaP9BsEeuwcYDZ70avyTWFjl7TZEKKM421LCRhM="
+      "revision": "7fa5a2fb78489c0ddc0316d374a3a074dfc67783",
+      "url": "https://github.com/NMWplays/Liquid-Lyrics/archive/7fa5a2fb78489c0ddc0316d374a3a074dfc67783.tar.gz",
+      "hash": "sha256-Vou+52DakfYC43a1STgEay/jRzXoBblbSyx5PmK6yOE="
     },
     "dux-shell": {
       "type": "GitRelease",
@@ -24,10 +24,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v2.1.1",
-      "revision": "a9a7e1439171ced668ff58d7d6eb010db546f932",
-      "url": "https://api.github.com/repos/duxlabs-dev/dux-shell/tarball/refs/tags/v2.1.1",
-      "hash": "sha256-0flUp1R9UTv/00OCvS+54VJXB0LxIvueg6m6UjG/Ego="
+      "version": "v2.2.1",
+      "revision": "52f8e6d44ec9b71078787df55e31fa548709e003",
+      "url": "https://api.github.com/repos/duxlabs-dev/dux-shell/tarball/refs/tags/v2.2.1",
+      "hash": "sha256-fZ/ghRDW7DhYP9y4jI8hvlNP8E4q0AAnp2XG+VDycrc="
     },
     "flake-parts": {
       "type": "Git",
@@ -38,9 +38,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ea2630b7470978622c7689a1ff75d2b389175399",
-      "url": "https://github.com/hercules-ci/flake-parts/archive/ea2630b7470978622c7689a1ff75d2b389175399.tar.gz",
-      "hash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo="
+      "revision": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+      "url": "https://github.com/hercules-ci/flake-parts/archive/63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc.tar.gz",
+      "hash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4="
     },
     "hardware": {
       "type": "Git",
@@ -51,9 +51,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "1a8ff4f57ffe1f732beaa1db842247a381ea471d",
-      "url": "https://github.com/NixOS/nixos-hardware/archive/1a8ff4f57ffe1f732beaa1db842247a381ea471d.tar.gz",
-      "hash": "sha256-mJok3uMK0awq2MPKdSnvTxm3UD89KD3LclQzASgtY1s="
+      "revision": "aad6797258890a23f1199530403b552d09c75ac6",
+      "url": "https://github.com/NixOS/nixos-hardware/archive/aad6797258890a23f1199530403b552d09c75ac6.tar.gz",
+      "hash": "sha256-xjuiIqhOLyxfK163UxnnctDbedzKKRkDQzD9FY74Fig="
     },
     "home-manager": {
       "type": "Git",
@@ -64,9 +64,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "2c0c1f01521469cf0271180c453c79782d53c2f6",
-      "url": "https://github.com/nix-community/home-manager/archive/2c0c1f01521469cf0271180c453c79782d53c2f6.tar.gz",
-      "hash": "sha256-7OoWDsYO9teiPxl0QdlS5lYE20Pue8/5mpscSL32FUA="
+      "revision": "ed41c13dd52700787c21d860c1a916e142d2bd44",
+      "url": "https://github.com/nix-community/home-manager/archive/ed41c13dd52700787c21d860c1a916e142d2bd44.tar.gz",
+      "hash": "sha256-2i31FPtlkkKcV4AMkHLDzn9FttfS43mB614vQ1CWMcY="
     },
     "moody-nvim": {
       "type": "GitRelease",
@@ -117,8 +117,8 @@
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1109744.4fe25e12eb9f/nixexprs.tar.xz",
-      "hash": "sha256-4/Yzr1fWTh/zBAR1tR84ZQ1Zhmor8AXwgD4AS7sPn60="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.xz",
+      "hash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4="
     },
     "nixvim": {
       "type": "Git",
@@ -129,9 +129,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "453dc9c5037e6d1bec81d2a51ddacd58a2f44e9c",
-      "url": "https://github.com/nix-community/nixvim/archive/453dc9c5037e6d1bec81d2a51ddacd58a2f44e9c.tar.gz",
-      "hash": "sha256-yJ072hxngo/srNdLTp4BlFeo0hedwnKicI3TGlSXLFE="
+      "revision": "073d2ee99c5de9550b2b9ee597abf9dd7eadefca",
+      "url": "https://github.com/nix-community/nixvim/archive/073d2ee99c5de9550b2b9ee597abf9dd7eadefca.tar.gz",
+      "hash": "sha256-sEwuYSlubCO4eXdYEY+uysM3dIaKHN8bCd1wSF6P1SM="
     },
     "sortPlay": {
       "type": "Git",
@@ -142,9 +142,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "476b43d142911ca79178c0a1f8edc92901ea6222",
-      "url": "https://github.com/hoeci/sort-play/archive/476b43d142911ca79178c0a1f8edc92901ea6222.tar.gz",
-      "hash": "sha256-ieQqDvLG4k4HeylzIO9uzwLXuBU4RipB7Ob5xezvLi0="
+      "revision": "443f5cf13ddf58b9d2d0e9259a95bdf23cc5ab16",
+      "url": "https://github.com/hoeci/sort-play/archive/443f5cf13ddf58b9d2d0e9259a95bdf23cc5ab16.tar.gz",
+      "hash": "sha256-QSXAZtTNCzgWMvvAPTdSWXO9Vtwn4QyPUol4+4269gA="
     },
     "spicetify-apps": {
       "type": "Git",
@@ -181,9 +181,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "13e6fed4eb99f809d390fb50f591bed6cb716dc0",
-      "url": "https://github.com/Gerg-L/spicetify-nix/archive/13e6fed4eb99f809d390fb50f591bed6cb716dc0.tar.gz",
-      "hash": "sha256-a+za5QCDlOe/PsuMlZiBcQ13cyiyOscK17BAJFu1/dE="
+      "revision": "67e42004ace9d2f0b7ced130b0ee7ffd40ea88a9",
+      "url": "https://github.com/Gerg-L/spicetify-nix/archive/67e42004ace9d2f0b7ced130b0ee7ffd40ea88a9.tar.gz",
+      "hash": "sha256-SSC3MIplF+aBU1MxF87WZVmNolPAfC3zJ1uSGX0pKBE="
     },
     "stylix": {
       "type": "Git",
@@ -194,9 +194,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "3e27b6c499e507df6e3bb8eca3614f5c95e28140",
-      "url": "https://github.com/nix-community/stylix/archive/3e27b6c499e507df6e3bb8eca3614f5c95e28140.tar.gz",
-      "hash": "sha256-2pkE97wOXAYIn2/Nhs9y+iR0qVT+g/3UtukXdkywxXc="
+      "revision": "e58bc9045048a20e8e69198b698924c3eac045e5",
+      "url": "https://github.com/nix-community/stylix/archive/e58bc9045048a20e8e69198b698924c3eac045e5.tar.gz",
+      "hash": "sha256-36R2EmHGmBeV716Au00MlA5Jwnf3nPrmLb2u4BNghdQ="
     },
     "system": {
       "type": "Git",
