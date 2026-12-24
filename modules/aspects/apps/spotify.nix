@@ -49,29 +49,24 @@
           spicetify = {
             enable = true;
             wayland = true;
-            windowManagerPatch = true;
             colorScheme = "custom";
             customColorScheme = stylixColorScheme;
 
             # https://gerg-l.github.io/spicetify-nix/custom-apps.html
-            enabledCustomApps = builtins.attrValues {
-              inherit (spicePkgs.apps)
-                newReleases
-                marketplace
-                ;
-            };
+            # enabledCustomApps = builtins.attrValues {
+            #   inherit (spicePkgs.apps)
+            #     marketplace
+            #     ;
+            # };
             # https://gerg-l.github.io/spicetify-nix/extensions.html
             enabledExtensions =
               builtins.attrValues {
                 inherit (spicePkgs.extensions)
                   allOfArtist
-                  keyboardShortcut
                   shuffle
                   hidePodcasts
                   goToSong
                   listPlaylistsWithSong
-                  skipStats
-                  songStats
                   aiBandBlocker
                   history
                   playNext
@@ -91,7 +86,7 @@
             # View all snippets: https://github.com/spicetify/marketplace/blob/main/resources/snippets.json
             enabledSnippets = [
               /* css */ ''
-                * {
+                body {
                   font-family: ${config.stylix.fonts.monospace.name}, Noto Sans !important;
                 }
               ''
