@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-DEFAULT_INPUT_DIR="$HOME/Pictures/Wallpapers"
+DEFAULT_INPUT_DIR="$HOME/Pictures/Wallpapers-source"
 DEFAULT_OUTPUT_BASE="$HOME/Pictures"
 
 theme_name="$1"
@@ -22,7 +22,12 @@ read -r -p "Apply this theme to all images? (y/N): " confirm
   fi
 fi
 
-# Set output folder name
-folder_name=$(echo "$theme_name" | sed 's/ /-/g; s/[()]//g')
-output_dir="$DEFAULT_OUTPUT_BASE/Wallpaper-$folder_name"
+theme_folder=$(echo "$theme_name" | sed 's/ /-/g; s/[()]//g')
+dir_folder=$(basename "$input_dir" | sed 's/ /-/g; s/[()]//g')
+
+if [ "$dir_folder" = "Wallpapers-source" ]; then
+  output_dir="$DEFAULT_OUTPUT_BASE/wallpapers-${theme_folder}"
+else
+  output_dir="$DEFAULT_OUTPUT_BASE/${dir_folder}-${theme_folder}"
+fi
 gowall convert --dir "$input_dir" --output "$output_dir" -t "$theme_name"

@@ -60,7 +60,7 @@ stdenvNoCC.mkDerivation {
   installPhase = ''
     mkdir -p $out/bin $out/share/gowall
 
-    python3 ${./convert-base16.py} ${base16-schemes}/share/themes $out/share/gowall/config.yml
+    python3 ${./convert-base16.py} $out/share/gowall/config.yml ${base16-schemes}/share/themes ${./custom-themes}
 
     substitute ${gowall-wrap}/bin/gowall-wrap $out/bin/tinted-gowall \
       --subst-var-by config $out/share/gowall/config.yml \
