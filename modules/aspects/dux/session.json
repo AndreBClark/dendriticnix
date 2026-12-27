@@ -1,11 +1,16 @@
 {
-  "wallpaperPath": "/home/andrec/Pictures/Wallpapers-tokyo-storm/AC6_1316190.jpeg",
+  "wallpaperPath": "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/armored-core-6-fires-of-63964ada5a33d.jpg",
   "weatherLocation": "",
   "lockScreenAutoPositions": {
     "DP-2": {
       "width": 2560,
       "height": 1440,
-      "positions": {}
+      "positions": {
+        "lock_clock": {
+          "x": 48,
+          "y": 1182
+        }
+      }
     }
   },
   "terminalOverride": "kitty",
@@ -16,7 +21,6 @@
   "wallpaperCyclingRandom": true,
   "wallpaperCyclingRecursive": true,
   "wallpaperCyclingInterval": 900,
-  "wallpaperCyclingFolderPath": "/home/andrec/Pictures/Wallpapers-tokyo-storm",
   "dockPins": {
     "dock": [
       "kitty",
@@ -48,6 +52,7 @@
     "#4d2e21"
   ],
   "recentWallpapers": [
+    "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/armored-core-6-fires-of-63964ada5a33d.jpg",
     "/home/andrec/Pictures/Wallpapers-tokyo-moon/wallhaven.cc_o533g5.jpeg"
   ],
   "showThirdPartyPlugins": true,

@@ -357,36 +357,36 @@
   "spotlightBarShowModeChips": true,
   "dashTabs": [
     {
-      "id": "overview",
-      "enabled": true
+      "enabled": true,
+      "id": "overview"
     },
     {
-      "id": "weather",
-      "enabled": true
+      "enabled": true,
+      "id": "weather"
     },
     {
-      "id": "media",
-      "enabled": true
+      "enabled": true,
+      "id": "media"
     },
     {
-      "id": "wallpaper",
-      "enabled": true
+      "enabled": true,
+      "id": "wallpaper"
     },
     {
-      "id": "profiles",
-      "enabled": true
+      "enabled": true,
+      "id": "profiles"
     },
     {
-      "id": "notifications",
-      "enabled": true
+      "enabled": true,
+      "id": "notifications"
     },
     {
-      "id": "wellbeing",
-      "enabled": false
+      "enabled": false,
+      "id": "wellbeing"
     },
     {
-      "id": "settings",
-      "enabled": false
+      "enabled": false,
+      "id": "settings"
     }
   ],
   "dashCards": [
@@ -439,8 +439,7 @@
   "iconFolderRecolor": true,
   "cursorSettings": {
     "cursor": 32,
-    "theme": "BreezeX-RosePine-Linux",
-    "size": 28
+    "theme": "BreezeX-RosePine-Linux"
   },
   "soundsEnabled": false,
   "acMonitorTimeout": 300,
@@ -616,9 +615,9 @@
         },
         {
           "enabled": true,
+          "focusedWindowShowAppName": true,
           "focusedWindowSize": 3,
-          "id": "focusedWindow",
-          "focusedWindowShowAppName": true
+          "id": "focusedWindow"
         }
       ],
       "maximizeWidgetIcons": false,
@@ -647,14 +646,14 @@
           "id": "clipboard"
         },
         {
+          "batteryDirection": "vertical",
           "batteryStyle": "icon",
           "enabled": true,
           "id": "battery",
           "showBatteryPercentOnlyOnBattery": true,
           "showBatteryPowerDischarging": true,
           "showBatteryTime": true,
-          "showBatteryTimeOnlyOnBattery": true,
-          "batteryDirection": "vertical"
+          "showBatteryTimeOnlyOnBattery": true
         }
       ],
       "screenPreferences": [
@@ -790,7 +789,6 @@
         {
           "enabled": true,
           "id": "sysmon",
-          "popout": "processes",
           "metrics": [
             {
               "device": "cpu",
@@ -798,12 +796,12 @@
                 "usage"
               ]
             }
-          ]
+          ],
+          "popout": "processes"
         },
         {
           "enabled": true,
           "id": "sysmon",
-          "popout": "processes",
           "metrics": [
             {
               "device": "cpu",
@@ -811,7 +809,8 @@
                 "temp"
               ]
             }
-          ]
+          ],
+          "popout": "processes"
         },
         {
           "enabled": true,
