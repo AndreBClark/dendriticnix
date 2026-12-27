@@ -71,9 +71,15 @@ stdenvNoCC.mkDerivation {
     ln -s ${wallpaper-batch}/bin/wallpaper-batch $out/bin/wallpaper-batch
 
     mkdir -p $out/share/fish/vendor_completions.d
-    ln -s ${gowall}/share/fish/vendor_completions.d/gowall.fish \
-          $out/share/fish/vendor_completions.d/tinted-gowall.fish
-    ln -s ${gowall}/share/fish/vendor_completions.d/gowall.fish \
+
+    # Build the quoted/space-separated theme list from the generated config.yml
+    # e.g. 'gruvbox-dark-hard' 'tokyo-night-neon' ...
+    theme_list=$(python3 ${./extract-theme-names.py} "$out/share/gowall/config.yml")
+
+    substitute ${./tinted-gowall.fish.in} $out/share/fish/vendor_completions.d/tinted-gowall.fish \
+      --subst-var-by THEME_LIST "$theme_list"
+
+    cp $out/share/fish/vendor_completions.d/tinted-gowall.fish \
           $out/share/fish/vendor_completions.d/gowall.fish
 
     install -Dm644 ${./wallpaper-batch.fish} $out/share/fish/vendor_completions.d/wallpaper-batch.fish
