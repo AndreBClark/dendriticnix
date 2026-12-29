@@ -64,9 +64,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "3162f22b2dec3fb49ae04d8b03f50a3cc251f086",
-      "url": "https://github.com/nix-community/home-manager/archive/3162f22b2dec3fb49ae04d8b03f50a3cc251f086.tar.gz",
-      "hash": "sha256-Fq6dx5k1qIfEomYQ8AI6b6bGb654LTu9h2vHEw7RZeE="
+      "revision": "eb92f53d53ba13dfb5066c8441e845a808005fd5",
+      "url": "https://github.com/nix-community/home-manager/archive/eb92f53d53ba13dfb5066c8441e845a808005fd5.tar.gz",
+      "hash": "sha256-3JEi7V0iguDOFAt252uRymEme2RdtOt9zOkLywt3ktw="
     },
     "moody-nvim": {
       "type": "GitRelease",
