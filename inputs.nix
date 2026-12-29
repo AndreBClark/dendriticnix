@@ -39,7 +39,7 @@
   };
   import-tree.url = "github:denful/import-tree";
   nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
-  nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
+  nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
   nixvim.url = "github:nix-community/nixvim";
   sops-nix = {
     inputs.nixpkgs.follows = "nixpkgs";
