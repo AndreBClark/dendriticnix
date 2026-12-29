@@ -1,4 +1,4 @@
-{ lib, ... }: {
+{ lib, den, ... }: {
   den = {
     default = {
       nixos =
@@ -26,6 +26,8 @@
           homeManager.home.stateVersion = "25.11";
         }
       ];
+      host.includes = [ den.batteries.user-aspects ];
     };
+    migrations.user-host-content.acknowledged = true;
   };
 }
