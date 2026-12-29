@@ -7,8 +7,5 @@ palette:
   base00: "#24283B" #             Tokyo Night Storm base01
   base01: "#2C3147"
   base02: "#343A52" #             Tokyo Night Storm base{02..05+7}
-  base0A: "#2AC3DE" # turquoise
   base0C: "#B4F9F8" # Cyan
   base0D: "#82AAFF" # Soft Blue   Tokyo Night Moon           base0D
-  base0E: "#BB9AF7" # Neon Violet Tokyo Night Moon           base0E
-  base0F: "#BB9AF7"
