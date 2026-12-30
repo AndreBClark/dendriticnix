@@ -34,7 +34,7 @@
           enable = true;
           nvimRuntime = true;
           luaLib = true;
-          plugins = true;
+          plugins = false;
           excludedPlugins = [
             "nvim-treesitter"
             "snacks.nvim"
@@ -56,7 +56,10 @@
             enable = true;
             defaultEditor = true;
             colorschemes = mkColorscheme { inherit user pkgs lib; };
-            nixpkgs.config.allowUnfree = true;
+            nixpkgs.config = {
+              allowUnfree = true;
+              permittedInsecurePackages = [ "pnpm-11.27.0" ];
+            };
           };
 
           stylix.targets.nixvim = {
@@ -80,7 +83,11 @@
           system = pkgs.stdenv.hostPlatform.system;
           pkgsUnfree = import pkgs.path {
             inherit system;
-            config.allowUnfree = true;
+            config = {
+              allowUnfree = true;
+              permittedInsecurePackages = [ "pnpm-11.27.0" ];
+            };
+
           };
           user = den.hosts.${system}.seadragon.users.andrec;
         in
