@@ -49,7 +49,7 @@
 
           nix.extraOptions = ''
             netrc-file = ${config.sops.secrets."nix-netrc".path}
-            access-tokens = github.com=${config.sops.secrets.github_token.path}
+            access-tokens = github.com=${config.sops.secrets.github-pat.path}
           '';
         };
       homeManager = {
