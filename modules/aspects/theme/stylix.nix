@@ -55,10 +55,7 @@
             inherit (stylix.cursor) name size;
             package = pkgs.${stylix.cursor.package};
           };
-          icons = {
-            inherit (stylix.icons) enable dark light;
-            package = pkgs.${stylix.icons.package};
-          };
+          icons.enable = false;
         };
       in
       {
