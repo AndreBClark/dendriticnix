@@ -13,7 +13,6 @@
           system.stateVersion = "25.11";
           programs.nix-ld.enable = true;
         };
-      darwin.system.stateVersion = 6;
     };
     schema = {
       user.classes = lib.mkDefault [ "homeManager" ];
