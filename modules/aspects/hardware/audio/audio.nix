@@ -68,6 +68,7 @@ in
             easyeffects
             alsa-tools
             alsa-utils
+            pwvucontrol
             ;
         }
         ++ [ pkgs.pipewire.jack ];
