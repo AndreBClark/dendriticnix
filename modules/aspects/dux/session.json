@@ -1,14 +1,29 @@
 {
-  "wallpaperPath": "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/armored-core-6-fires-of-63964ada5a33d.jpg",
+  "wallpaperPath": "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/FallingFrontier_FR07.02.png",
   "weatherLocation": "",
+  "desktopWidgetInstancePositions": {
+    "lock_auth": {
+      "_synced": {
+        "x": 0,
+        "y": 0.08036024305555556,
+        "anchorX": "center",
+        "anchorY": "end"
+      }
+    }
+  },
   "lockScreenAutoPositions": {
     "DP-2": {
       "width": 2560,
       "height": 1440,
+      "positions": {}
+    },
+    "HDMI-A-1": {
+      "width": 1920,
+      "height": 1080,
       "positions": {
         "lock_clock": {
-          "x": 48,
-          "y": 1182
+          "x": 1452,
+          "y": 822
         }
       }
     }
@@ -20,15 +35,13 @@
   "wallpaperCyclingEnabled": true,
   "wallpaperCyclingRandom": true,
   "wallpaperCyclingRecursive": true,
-  "wallpaperCyclingInterval": 900,
+  "wallpaperCyclingFolderPath": "/home/andrec/Pictures/wallpapers-tokyo-neon-mono",
   "dockPins": {
     "dock": [
       "kitty",
       "steam",
-      "vivaldi-stable",
       "spotify",
       "discord",
-      "org.gnome.Nautilus",
       "dms_settings",
       "obsidian"
     ]
@@ -52,6 +65,12 @@
     "#4d2e21"
   ],
   "recentWallpapers": [
+    "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/John Harris_Science-fiction-John-Harris-1970-6.jpg",
+    "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/1888160_20261220005656_1.png",
+    "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/1888160_20261216235002_1.png",
+    "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/1888160_20261216232717_1.png",
+    "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/1888160_20261216231616_1.png",
+    "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/aleksandre-lortkipanidze-fr05-01.jpg",
     "/home/andrec/Pictures/wallpapers-tokyo-neon-mono/armored-core-6-fires-of-63964ada5a33d.jpg",
     "/home/andrec/Pictures/Wallpapers-tokyo-moon/wallhaven.cc_o533g5.jpeg"
   ],
@@ -106,7 +125,7 @@
       "y": 0.14007365152570936
     }
   },
-  "lastAppliedIconTheme": "Papirus-Dark",
+  "lastAppliedIconTheme": "dux-icons-dms-91d991ca",
   "iconFoldersPresent": true,
   "configVersion": 8
 }
