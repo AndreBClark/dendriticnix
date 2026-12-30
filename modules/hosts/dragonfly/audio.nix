@@ -2,7 +2,7 @@
 let
   inherit (den.aspects.hardware.audio.lib)
     mkAlsaVisibility
-    mkAlsaDefaults
+    # mkAlsaDefaults
     mkEasyEffectsAutoload
     ;
 in
@@ -27,10 +27,10 @@ in
             actions.update-props."node.description" = "Headset Mic";
           }
         ])
-        (mkAlsaDefaults "dragonfly" {
-          sink = "alsa_output.pci-0000_00_1f.3.analog-stereo";
-          source = "easyeffects_source";
-        })
+        # (mkAlsaDefaults "dragonfly" {
+        #   sink = "alsa_output.pci-0000_00_1f.3.analog-stereo";
+        #   source = "easyeffects_source";
+        # })
       ];
 
     provides.to-users.homeManager =
