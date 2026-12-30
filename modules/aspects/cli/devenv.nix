@@ -40,11 +40,16 @@
               mode = "0440";
               group = "wheel";
             };
-            secrets."gitlab-pat" = { };
+            secrets = {
+              "gitlab-pat" = { };
+              "github-pat" = { };
+            };
+            age.sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
           };
 
           nix.extraOptions = ''
             netrc-file = ${config.sops.secrets."nix-netrc".path}
+            access-tokens = github.com=${config.sops.secrets.github_token.path}
           '';
         };
       homeManager = {
